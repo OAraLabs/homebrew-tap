@@ -3,8 +3,8 @@ class Oara < Formula
 
   desc "AI agent daemon that runs on hardware you own"
   homepage "https://github.com/OAraLabs/Prometheus"
-  url "https://files.pythonhosted.org/packages/14/e2/b7672b2f305945d2d9c79921c7e885316e3e617e094770de77cea2f6d1b3/oara_prometheus-0.9.25.tar.gz"
-  sha256 "e94a9ff16b8131c46f275fdef6d85251b27c3b945324bbc648a5a872839d9a91"
+  url "https://files.pythonhosted.org/packages/46/41/e55f861ca3fa0b2afda972a146dc3fd2cfbfbb8487cd60c66f5b744dc6cf/oara_prometheus-0.9.26.tar.gz"
+  sha256 "56ffaf8487106b83985f82010b7b5a2487c666624da3739ff55d320552d8b8f8"
   license "MIT"
 
   depends_on "cryptography"
@@ -159,8 +159,8 @@ class Oara < Formula
   end
 
   resource "uvicorn" do
-    url "https://files.pythonhosted.org/packages/da/34/30e9280707135d2cfc589dfff3cb796bd07a3aeb1a3e415ba09dd89d7bb4/uvicorn-0.54.0.tar.gz"
-    sha256 "a2e33cbfaa0306f8e6b0c13e0cb89d7d7a2da3e62b90c66e18c33d9807b28620"
+    url "https://files.pythonhosted.org/packages/60/32/ed1b49f4eca183639f1048bc48494c8e24386c865dce1357cd108d5871ea/uvicorn-0.55.0.tar.gz"
+    sha256 "b65ae5f0f30cdcbc26a104b93d7d19723aa5f46fec3915a6c247d5795449331c"
   end
 
   resource "watchdog" do
