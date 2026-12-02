@@ -3,8 +3,8 @@ class Oara < Formula
 
   desc "AI agent daemon that runs on hardware you own"
   homepage "https://github.com/OAraLabs/Prometheus"
-  url "https://files.pythonhosted.org/packages/46/41/e55f861ca3fa0b2afda972a146dc3fd2cfbfbb8487cd60c66f5b744dc6cf/oara_prometheus-0.9.26.tar.gz"
-  sha256 "56ffaf8487106b83985f82010b7b5a2487c666624da3739ff55d320552d8b8f8"
+  url "https://files.pythonhosted.org/packages/6d/83/eb72cca3475998428e3555cfe535fcf3b57c9647c590311a1bb27e7316e3/oara_prometheus-0.9.28.tar.gz"
+  sha256 "f8dfdb4ea3e250bc1d547e217a7ebd2de82bb963e3dbbd6c9552fa65a7d32c15"
   license "MIT"
 
   depends_on "cryptography"
@@ -84,8 +84,8 @@ class Oara < Formula
   end
 
   resource "lxml" do
-    url "https://files.pythonhosted.org/packages/2e/42/3757a054edc6945e7934a1d8fff607eb8c105883f4ccdae5fc68e5dfab87/lxml-6.2.0.tar.gz"
-    sha256 "07f185a5757e24bef8ebfe1eeeae4ea903f0a168b647f2b9bd1c88193ca0c412"
+    url "https://files.pythonhosted.org/packages/7c/b6/bf9f4746ced527642368ca56a9afe7f8c640fbf672c0f3d64d90f3d4a11f/lxml-6.2.1.tar.gz"
+    sha256 "6cb01e7459e7a99d0e446ef323ec4e2c50549407d606756d1ed5f3e0dc82b8c6"
   end
 
   resource "markdown-it-py" do
