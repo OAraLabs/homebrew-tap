@@ -3,8 +3,8 @@ class Oara < Formula
 
   desc "AI agent daemon that runs on hardware you own"
   homepage "https://github.com/OAraLabs/Prometheus"
-  url "https://files.pythonhosted.org/packages/03/74/7696b73ded6cfbe639efc818cea3ec2c882f671431eec176511697479c5b/oara_prometheus-0.10.0.tar.gz"
-  sha256 "0bc9ff5fc2fe77e248e95f7427b27650a3c828d4d3bfb58284bb37754c0f99d6"
+  url "https://files.pythonhosted.org/packages/40/b1/c6fd089e2f3c644e02060cb7475a793313e70a40781a3127350909728fe7/oara_prometheus-0.10.1.tar.gz"
+  sha256 "b0ec126d0f7a4ccf88f6bf8ae84fb23f0b763e92d326667c5b8c683baa01f26a"
   license "MIT"
 
   depends_on "cryptography"
@@ -59,8 +59,8 @@ class Oara < Formula
   end
 
   resource "fastapi" do
-    url "https://files.pythonhosted.org/packages/49/30/9373e95567a79f52586378b4465414ff3bd0459345e96040df6ae83552f2/fastapi-0.167.0.tar.gz"
-    sha256 "824ab1a0aaed21e2bfea98c9e4b77e673d5d75a26e7e2d61c599319b822cd432"
+    url "https://files.pythonhosted.org/packages/55/bd/f8baf322449c82a5482d7a14255fead0ce1f8466e7c609f905270c8a3f2c/fastapi-0.168.0.tar.gz"
+    sha256 "7f7f382445916c61eea70106ba4929099f661c17caf63f4e1d05e8013ec4e78d"
   end
 
   resource "h11" do
@@ -79,8 +79,8 @@ class Oara < Formula
   end
 
   resource "idna" do
-    url "https://files.pythonhosted.org/packages/7b/f2/49de8a3ad60ecb57466235a74f9446cf644604ae187b9d8bde736ba95a62/idna-3.21.tar.gz"
-    sha256 "13c8b14853c5c336eaab526f3390817e9c8fcd8fa175abdd1a7480a5c94f99cb"
+    url "https://files.pythonhosted.org/packages/f4/93/83426e4c44739bb1a111a50d9bbb4a6153da9626b0a662a5abf646d95a02/idna-3.22.tar.gz"
+    sha256 "136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed"
   end
 
   resource "lxml" do
