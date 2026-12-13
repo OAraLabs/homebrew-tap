@@ -3,8 +3,8 @@ class Oara < Formula
 
   desc "AI agent daemon that runs on hardware you own"
   homepage "https://github.com/OAraLabs/Prometheus"
-  url "https://files.pythonhosted.org/packages/40/b1/c6fd089e2f3c644e02060cb7475a793313e70a40781a3127350909728fe7/oara_prometheus-0.10.1.tar.gz"
-  sha256 "b0ec126d0f7a4ccf88f6bf8ae84fb23f0b763e92d326667c5b8c683baa01f26a"
+  url "https://files.pythonhosted.org/packages/39/f4/2691b5f1ba482d740179b7e8b27819de6ca7e818183e569c7196153bb3eb/oara_prometheus-0.10.2.tar.gz"
+  sha256 "31938af8a8fa58b8e8c7f3eec01aa50e0be2c31747ea4e20329e6befa3574e30"
   license "MIT"
 
   depends_on "cryptography"
