@@ -3,8 +3,8 @@ class Oara < Formula
 
   desc "AI agent daemon that runs on hardware you own"
   homepage "https://github.com/OAraLabs/Prometheus"
-  url "https://files.pythonhosted.org/packages/39/f4/2691b5f1ba482d740179b7e8b27819de6ca7e818183e569c7196153bb3eb/oara_prometheus-0.10.2.tar.gz"
-  sha256 "31938af8a8fa58b8e8c7f3eec01aa50e0be2c31747ea4e20329e6befa3574e30"
+  url "https://files.pythonhosted.org/packages/5d/9b/2a9be198c8ac3f1136eb8cf88667fab7607d1c2d438178b4782ab3840163/oara_prometheus-0.10.3.tar.gz"
+  sha256 "593dcc0d6be7fbaf365e9a8980ba1156429239cbd435bc6356fcf39075dfebd3"
   license "MIT"
 
   depends_on "cryptography"
@@ -44,8 +44,8 @@ class Oara < Formula
   end
 
   resource "croniter" do
-    url "https://files.pythonhosted.org/packages/54/17/3c60d4cf8c8768f8a116328f94ddb2f205e64d5afbb1bcb85f315bfbbf42/croniter-7.0.0.tar.gz"
-    sha256 "a0b2568303c774f6a4ea2d4ce2e72b1ee911029c7070d64a1befe05cdb107f5a"
+    url "https://files.pythonhosted.org/packages/94/38/db81b4a43650b7af74a33b0a4cf53663aacb28f6b766721cb7b744c25878/croniter-8.0.0.tar.gz"
+    sha256 "ab1609fab7e4f2f79c20d0ec1c4cd498d757171fd0408901b1ee4e5839073cb7"
   end
 
   resource "distro" do
@@ -59,8 +59,8 @@ class Oara < Formula
   end
 
   resource "fastapi" do
-    url "https://files.pythonhosted.org/packages/55/bd/f8baf322449c82a5482d7a14255fead0ce1f8466e7c609f905270c8a3f2c/fastapi-0.168.0.tar.gz"
-    sha256 "7f7f382445916c61eea70106ba4929099f661c17caf63f4e1d05e8013ec4e78d"
+    url "https://files.pythonhosted.org/packages/de/dd/09a609d780b34e6d4350036f00422574139c3f242bba8436affae96d3f87/fastapi-0.168.1.tar.gz"
+    sha256 "d1fb01eb0cd91bb28f9363dd7b5f836e51d38df9d03361fe936d968354cb3d28"
   end
 
   resource "h11" do
@@ -139,8 +139,8 @@ class Oara < Formula
   end
 
   resource "pyyaml" do
-    url "https://files.pythonhosted.org/packages/76/b8/c0b780928e2fb1c87e9e375818c6f121da2398b071012d1747be300b83f4/pyyaml-6.0.4.tar.gz"
-    sha256 "e24bf71af8a432d7808fabff134d38dfe16d3cbb41f2873bb4b1e42422de0a1a"
+    url "https://files.pythonhosted.org/packages/e8/84/61687654a726c5a28b92f74c70745ee9bf769167e0222135399fe183abbe/pyyaml-6.0.5.tar.gz"
+    sha256 "0a4ff1cc504d5eb9d6b29df2b701379809d9a98a6d30c09a0ae135feb9b3b5f4"
   end
 
   resource "rich" do
@@ -159,8 +159,8 @@ class Oara < Formula
   end
 
   resource "uvicorn" do
-    url "https://files.pythonhosted.org/packages/b5/ed/e5edf642fd8ce51f4695d71ce6ac8a3396bf04ddc0c58fa1e88979096117/uvicorn-0.56.0.tar.gz"
-    sha256 "060a22a20146effda0dc29a84b500504a5645f357b796f2e53c075b39c3ca440"
+    url "https://files.pythonhosted.org/packages/5d/3c/8c3871968aa2fd6ecbc8c446ac285bff7f370ffa2c7d0d83c92ef822e6d7/uvicorn-0.57.0.tar.gz"
+    sha256 "f5e31b22f98a13f276241bfc971f639e6fc97b7e34019d9056f99e9eeac3f276"
   end
 
   resource "watchdog" do
